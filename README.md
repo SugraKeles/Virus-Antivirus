@@ -42,12 +42,7 @@ Projeyi kendi bilgisayarınızda derlemek ve çalıştırmak için:
 
 4.  **Yönetici Olarak Çalıştırın:**
     Sistem dosyalarına ve süreçlere müdahale edebilmesi için Visual Studio'yu veya derlenmiş `.exe` dosyasını **"Yönetici Olarak Çalıştır"** diyerek başlatın.
-
-## 📷 Ekran Görüntüleri
-
-| Tarama Ekranı | Karantina Bölümü |
-|:---:|:---:|
-| ![Scan]() | ![Quarantine]() |
+    
 
 ## ⚠️ Yasal Uyarı ve Sorumluluk Reddi
 
